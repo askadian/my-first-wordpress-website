@@ -1,0 +1,23 @@
+# Local environment secrets — never commit these
+website/.env
+deployment/**/*.tfvars
+!deployment/**/*.tfvars.example
+
+# Terraform state and cache
+**/.terraform/
+**/.terraform.lock.hcl
+**/terraform.tfstate
+**/terraform.tfstate.backup
+**/terraform.tfstate.d/
+
+# WordPress uploaded media (can be large; back up separately)
+website/uploads/*
+!website/uploads/.gitkeep
+
+# OS / editor noise
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+.idea/
+.vscode/
