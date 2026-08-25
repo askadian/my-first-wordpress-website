@@ -1,0 +1,5 @@
+-- Place SQL seed files in this directory.
+-- They are automatically loaded when the local MySQL container starts for the first time.
+-- Example files:
+--   01-schema.sql   - create tables / install WooCommerce schema
+--   02-data.sql     - insert sample products, categories, etc.

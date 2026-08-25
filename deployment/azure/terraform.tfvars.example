@@ -1,0 +1,10 @@
+# Copy this file to terraform.tfvars and fill in the required values.
+# Never commit terraform.tfvars to version control.
+
+azure_location = "East US"
+project_name   = "merchandise-wp"
+environment    = "dev"
+domain_name    = "merchandise.amreshkadian.com"
+db_name        = "wordpress"
+db_username    = "wordpress"
+db_password    = "CHANGE_ME"
